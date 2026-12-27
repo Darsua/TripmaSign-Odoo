@@ -29,7 +29,7 @@ An **E-Commerce & Signage Manufacturing Enterprise Resource Planning (ERP) Syste
 
 - **Custom Odoo Modules:** Tailored models for signage orders, production stages, and custom product catalogs
 - **Security & Access Control:** Custom record rules restricting customer data visibility and enforcing role-based permissions
-- **Transaction Safety & Validation:** Robust currency parsing and transaction validation
+- **Transaction Safety & Validation:** Currency parsing and transaction validation
 - **Seeder & Environment Tools:** Automated database seeders for development setup
 - **Responsive Dashboard:** Optimized grid layouts and navigation flows across orders, invoices, and dashboards
 
